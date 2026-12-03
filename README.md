@@ -105,5 +105,6 @@ the power mode, and the connection.
 
 ## License
 
-All rights reserved. Third-party license terms are in `THIRD_PARTY_NOTICES.md`
-in the installation folder.
+All rights reserved. Third-party components and their license terms are listed
+in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which is also included in the
+installation folder.

@@ -95,4 +95,5 @@ Windows 的螢幕、虛擬控制台、媒體面板或觸控板。電腦和裝置
 
 ## 授權
 
-Secondo 保留所有權利。第三方元件的授權條款附在安裝目錄的 `THIRD_PARTY_NOTICES.md`。
+Secondo 保留所有權利。使用的第三方元件和授權條款列在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，
+安裝目錄裡也有一份。
